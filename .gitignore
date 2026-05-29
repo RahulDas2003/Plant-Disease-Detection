@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large media files and screenshots
+*.mp4
+Screenshot*.png
+
+# Dataset raw files
+PlantVillage/
+
+# Ignore images inside data/ train and test datasets, but allow .gitkeep files
+data/**/*.JPG
+data/**/*.jpg
+data/**/*.png
+data/**/*.jpeg
+data/**/*.PNG
+data/**/*.JPEG
+
+# IDE files
+.vscode/
+.idea/
